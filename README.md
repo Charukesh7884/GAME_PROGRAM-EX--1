@@ -73,6 +73,3 @@ Material Editor Graph – Emissive
 
 Successfully implemented a custom golden metallic and emissive material in Unreal Engine by modifying Base Color, Metallic, Roughness, and Emissive properties and applying the material to a 3D sphere.
 
-### License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
